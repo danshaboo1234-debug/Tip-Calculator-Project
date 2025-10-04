@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body{
+  background-color: rgb(240, 51, 51);
+}
+.tip-calculator {
+  width: 50%;
+  height: 500px;
+  background-color: cadetblue;
+  margin: auto;
+  margin-top: 10%;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: underline solid white;
+  color: #ffffff;
+  padding: 15px;
+}
+ .input-fields {
+  /* background-color: darkkhaki;  */
+  height: 200px;
+}
+.input-fields label {
+  text-transform: uppercase;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: underline solid #ffffff;
+  color: #ffffff;
+  padding: 10px;
+}
+.input-fields input {
+  width: 97%;
+  height: 30px;
+  margin: 10px;
+  padding: 15px;
+}
+.input-fields input::placeholder {
+  text-transform: uppercase;
+}
+button{
+  text-transform: uppercase;
+  text-decoration: underline solid #ffffff;
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  color: #ffffff;
+  background-color: darkorange;
+  padding: 10px;
+  border-radius: 10px;
+  margin-left: 220px;
+  margin-top: 30px;
+}
+.result{
+  /* background-color: chocolate; */
+  height: 150px;
+  padding: 20px;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: bold;
+  /* text-align: center; */
+}
+
+/* Responsive layout for small screens */
+@media screen and (max-width: 600px) {
+  .tip-calculator {
+    width: 90%;
+    margin-top: 5%;
+    height: auto;
+    padding: 10px;
+  }
+
+  .input-fields label {
+    font-size: 18px;
+  }
+
+  .input-fields input {
+    width: 100%;
+    padding: 10px;
+  }
+
+  button {
+    margin-left: 0;
+    display: block;
+    margin: 20px auto;
+    font-size: 18px;
+  }
+
+  .result {
+    font-size: 16px;
+  }
+}

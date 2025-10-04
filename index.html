@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="tip-calculator">
+      <h1>tip calculator</h1>
+      <div class="input-fields">
+        <label>bil amount</label>
+        <br />
+        <input
+          type="number"
+          min="0"
+          required
+          placeholder="Enter the bil amount"
+          id="Bill-Amount"
+        />
+        <br />
+        <label>Tip Percentage</label>
+        <br />
+        <input
+          type="number"
+          required
+          min="0"
+          max="100"
+          placeholder="Enter the tip Percentage"
+          id="Tip-Percentage"
+        />
+        <label>Number of People</label>
+        <br />
+        <input
+          type="number"
+          min="1"
+          required
+          placeholder="Enter number of people"
+          id="people"
+        />
+      </div>
+      <br />
+      <button type="button" onclick="TipCalculator()">tip calculate</button>
+      <div class="result"></div>
+    </div>
+
+    <script src="logic.js"></script>
+  </body>
+</html>
